@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Farm, Fruits & Vegetables</title>
+
+<style>
+
+footer {
+    background: #1f4f3a;
+    color: white;
+    text-align: center;
+    padding: 50px 30px;
+}
+footer h2 {
+    margin-bottom: 15px;
+    font-size: 2em;
+}
+footer p {
+    margin: 10px 0;
+    font-size: 1.05em;
+    line-height: 1.6;
+}
+|
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7f5;
+    color: #2b2b2b;
+}
+header {
+    height: 100vh;
+    background: linear-gradient(
+        rgba(20,60,45,0.75),
+        rgba(20,60,45,0.75)
+    ),
+    url("hero-image.jpg"); 
+    background-size: cover;
+    background-position: center;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 1.2em;
+}
+nav {
+    position: sticky;
+    top: 0;
+    background: #1f4f3a;
+    padding: 15px;
+    text-align: center;
+    z-index: 10;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #cde5d8;
+}
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 30px;
+}
+section h2 {
+    color: #1f4f3a;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+.about p {
+    line-height: 1.8;
+    font-size: 1.05em;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+.video-box {
+    display: flex;
+    justify-content: center;
+}
+video {
+    width: 150%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.contact {
+    background: #e8eeea;
+    padding: 40px;
+    border-radius: 15px;
+}
+.contact p {
+    font-size: 1.1em;
+    margin: 15px 0;
+}
+footer {
+    background: #1f4f3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+    
+<header>
+    <div>
+        <h1>Farmville Agriculture Virac, Catanduanes</h1>
+        <p>Fresh • Sustainable • Farm-Grown Produce</p>
+    </div>
+</header>
+<nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#video">Video</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+    <h2>Farmville Story</h2>
+    <p>
+        Farmville in Virac, Catanduanes is a place where agriculture is a vital part of life. Agriculture in Virac, Catanduanes has a long history.
+        Which in short, gives us the conclusion that;
+        Farmville began as a small agricultural land dedicated to growing fresh fruits and other crops. Through years 
+        of careful farming and respect for nature, the farm developed sustainable practices that focus on quality, freshness, and environmental responsibility.
+        Some of their key products are Rice, abaca, vegetables, and corn. Which provides us with daily needs. 
+    </p>
+    <p>
+        Today, the farm continues to grow a wide variety of fruits and vegetables
+        while promoting healthy living.
+    </p>
+</section>
+
+<section id="gallery">
+    <h2>Farmville Gallery</h2>
+
+    <div class="gallery">
+        <img src="IMG_20260125_100656.jpg">
+        <img src="IMG_20260125_100625.jpg">
+        <img src="IMG_20260125_085825_1.jpg">
+        <img src="IMG_20260125_095745.jpg">
+        <img src="IMG_20260125_085915.jpg">
+        <img src="IMG_20260125_090014.jpg">
+    </div>
+</section>
+
+<section id="video">
+    <h2>Farm Experience</h2>
+    <div class="video-box">
+        <video controls>
+            <source src="Farmville.mp4" type="video/mp4">
+        </video>
+    </div>
+    
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+        <p>📞 <strong>Phone:</strong> 09498748020</p>
+        <p>📧 <strong>Email:</strong> philgap.bpi@gmail.com</p>
+        <p>📍 <strong>Location:</strong> Capital/Capitol of Virac, Catanduanes</p>
+    </div>
+</section>
+  
+   <footer>
+   <p> 2026 Farm Fruits & Vegetables.</p>
+   
+   </footer>
+  
+<script>
+  
+  const links = document.querySelectorAll('nav a');
+  links.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault(); 
+      const targetId = this.getAttribute('href').substring(1); 
+      const targetSection = document.getElementById(targetId);      
+      if (targetSection) {
+             targetSection.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+
+   </body>
+   </html>
